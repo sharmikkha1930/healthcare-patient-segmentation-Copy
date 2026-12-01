@@ -1,0 +1,11 @@
+{
+  "lookback_months": 24,
+  "rfm_segments": 4,
+  "min_k": 2,
+  "max_k": 8,
+  "min_segment_share": 0.05,
+  "silhouette_sample": 10000,
+  "billing_gst_included_twice": false,
+  "gst_rate": 0.18,
+  "available_beds_by_hospital": {}
+}
